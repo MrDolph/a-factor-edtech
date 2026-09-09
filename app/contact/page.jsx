@@ -24,7 +24,7 @@ export default function Contact() {
           A-Factor EdTech Solutions team directly.
         </p>
         <a
-          href="mailto:hello@afactoredtech.com.ng"
+          href="mailto:hello@a-factoredtechsolutions.com.ng"
           className="afactor-link"
           style={{
             display: "inline-block",
@@ -37,7 +37,7 @@ export default function Contact() {
             textDecoration: "none",
           }}
         >
-          hello@afactoredtech.com.ng
+          hello@a-factoredtechsolutions.com.ng
         </a>
       </div>
     </section>
