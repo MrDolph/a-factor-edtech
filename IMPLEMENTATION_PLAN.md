@@ -1,0 +1,13 @@
+# Implementation plan
+
+2026-12-17. Owner approved this approach; main and production remain protected.
+
+1. Phase 0: inspect branch, source, dependencies, contact, CMS, metadata and branding; establish build/development baselines; verify existing Vercel linkage read-only. Initial source audit complete; runtime and remote hosting checks pending.
+2. Establish documentation and content inventory. Record unsupported claims and email/status questions.
+3. Refine shared layout, responsive navigation, semantic main landmark and accessible reusable components while retaining Seal, fonts and navy/gold tokens.
+4. Restructure homepage; enhance six products. Add local service, portfolio and research datasets with explicit status labels. Add detail routes only where substantive content supports them.
+5. Enhance About/Contact/Docs/Legal without fabricated policies or an unconnected form. Standardise confirmed canonical metadata/sitemap and environment-aware preview indexing protection.
+6. Validate CMS failure/empty/malformed cases, build, routes, keyboard/mobile layouts, links and content. Assess dependency advisories separately before compatible upgrades.
+7. Review diffs and commit/push validated changes to upgrade. Verify existing a-factor-edtech Preview, commit, branch, URL and owner access. Stop for production review; never merge main or promote automatically.
+
+Open decisions: correct contact email; which proposed services are available commercially; current product statuses; registration evidence; project screenshots and verified outcomes. These do not block local scaffolding but block unsupported publication claims.

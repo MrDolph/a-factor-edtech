@@ -2,57 +2,58 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
-
-const siteUrl = "https://afactoredtech.com.ng";
+import { COMPANY } from "@/lib/content";
+import { isProduction } from "@/lib/seo";
+import { serializeJsonLd } from "@/lib/structured-data.mjs";
 const description =
-  "A-Factor EdTech Solutions designs and operates software for schools, students, and professionals across Africa — including AfacPara, AFacSIMS, A-Factor Exam Voucher Hub, and Credential Chain.";
-
+  "A-Factor EdTech Solutions connects software engineering, digital learning and research to build practical technology for institutions, businesses and individuals.";
 export const metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(COMPANY.url),
   title: {
     default: "A-Factor EdTech Solutions",
-    template: "%s",
+    template: "%s | A-Factor EdTech Solutions",
   },
   description,
+  robots: { index: isProduction, follow: isProduction },
   openGraph: {
-    title: "A-Factor EdTech Solutions",
+    title: COMPANY.name,
     description,
-    url: siteUrl,
-    siteName: "A-Factor EdTech Solutions",
+    url: COMPANY.url,
+    siteName: COMPANY.name,
     locale: "en_NG",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "A-Factor EdTech Solutions",
-    description,
-  },
+  twitter: { card: "summary_large_image", title: COMPANY.name, description },
 };
-
-const organizationJsonLd = {
+const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "A-Factor EdTech Solutions",
-  url: siteUrl,
-  logo: `${siteUrl}/icon.svg`,
+  name: COMPANY.name,
+  url: COMPANY.url,
+  logo: COMPANY.url + "/icon.svg",
   description,
-  email: "hello@afactoredtech.com.ng",
+  email: COMPANY.email,
   areaServed: "NG",
-  sameAs: ["https://mrdof-portfolio.vercel.app/"],
 };
-
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: serializeJsonLd(organization),
+          }}
         />
       </head>
       <body>
+        <a className="skip-link" href="#main-content">
+          Skip to content
+        </a>
         <Header />
-        {children}
+        <main id="main-content" tabIndex={-1}>
+          {children}
+        </main>
         <Footer />
         <BackToTop />
       </body>

@@ -1,11 +1,29 @@
+import {
+  COMPANY,
+  PRODUCTS,
+  SERVICES,
+  PORTFOLIO,
+  RESEARCH,
+} from "@/lib/content";
 export default function sitemap() {
-  const base = "https://afactoredtech.com.ng";
-  const routes = ["", "/products", "/about", "/contact", "/docs", "/legal"];
-
+  const routes = [
+    "",
+    "/products",
+    "/services",
+    "/portfolio",
+    "/research",
+    "/about",
+    "/contact",
+    "/docs",
+    "/legal",
+    ...PRODUCTS.map((p) => "/products/" + p.slug),
+    ...SERVICES.map((s) => "/services/" + s.slug),
+    ...PORTFOLIO.map((p) => "/portfolio/" + p.slug),
+    ...RESEARCH.map((r) => "/research/" + r.slug),
+  ];
   return routes.map((route) => ({
-    url: `${base}${route}`,
-    lastModified: new Date(),
+    url: COMPANY.url + route,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : 0.7,
+    priority: route === "" ? 1 : route.split("/").length > 2 ? 0.5 : 0.7,
   }));
 }

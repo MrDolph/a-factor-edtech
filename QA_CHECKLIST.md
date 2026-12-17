@@ -1,0 +1,25 @@
+# QA checklist
+
+Measured on 2026-12-17. See docs/evaluation/v2-local-2026-12-17.json and DEVELOPMENT_LOG.md for scope, failures corrected and evidence hashes.
+
+- [x] Correct repository; upgrade tracks existing origin/upgrade.
+- [x] Main/origin/main unchanged at ebf4c226772f2009e01e001d39bbf32df56f3caa after fresh fetch.
+- [x] Separate temporary-directory frozen-lockfile install passed, lifecycle scripts disabled.
+- [x] Development server rendered successfully after fixes; final QA used production build.
+- [x] Next.js 15.5.31 production build exited 0, 37/37 pages generated.
+- [x] Configured ESLint check passed.
+- [x] Node regression tests 8/8 passed: CMS fallback/content validation and script-safe JSON-LD.
+- [x] Full dependency audit reported zero advisories at execution time.
+- [x] HTTP regression after final build: 29 content routes 200, five invalid-route cases branded 404.
+- [x] Six products, confirmed email and mailto-only contact; no message sent.
+- [x] Correct canonical metadata/JSON-LD, sitemap, preview noindex metadata/header and disallow robots.
+- [x] Chrome browser run: 21 results, no page errors; no overflow at 1440/768/390/320 widths; 17 axe-audited views with zero WCAG A/AA violations.
+- [x] Mobile menu expand/Escape/route close, reduced motion and skip-link focus passed.
+- [x] Desktop and mobile screenshots inspected locally; project illustrations explicitly labelled.
+- [x] External URLs checked read-only: seven titled pages reached; three WordPress browser challenges and one voucher-site timeout remain qualified.
+- [x] Existing Vercel project/current main production deployment verified; Preview SSO protection retained.
+- [x] Reviewed staged file list and diff; raw QA output/screenshots ignored.
+- [ ] Exact upgrade commit Preview deployment and authenticated HTTP verification.
+- [ ] Owner preview access and design acceptance.
+
+Not claimed: full product feature verification, live CMS dataset audit, delivered enquiry email, screen-reader audit, comprehensive accessibility certification or performance audit. ESLint 9 is deprecated upstream but retained for Next 15 compatibility. Production release is not approved.

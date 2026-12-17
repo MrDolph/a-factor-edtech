@@ -1,0 +1,11 @@
+# Changelog
+
+## Unreleased: V2 preparation, 2026-12-17
+
+Added project requirements, operating instructions, phased implementation plan, QA checklist and initial audit log. Existing upgrade branch fetched and checked out. No application changes, production changes, commits or deployment.
+
+## V2 implementation in progress (2026-12-17)
+
+Owner approved implementation/staging approach, contact email and Next.js security upgrade. Added expanded corporate sections and detail routes, responsive brand/navigation, qualified content, safe CMS fallback and preview SEO protections. Production/main unchanged. QA and deployment evidence will be recorded after execution.
+
+Local V2 validation completed: Next 15.5.31 build, ESLint, eight regressions, frozen install, route/preview SEO checks and automated browser/accessibility checks passed. Full dependency audit reported no advisories. Staging publication pending; main/production unchanged.

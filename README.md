@@ -1,76 +1,76 @@
-# A-Factor EdTech Solutions — Website
+# A-Factor EdTech Solutions V2
 
-Next.js 14 (App Router) site for A-Factor EdTech Solutions.
-
-## Structure
-
-- `app/` — pages (`/`, `/products`, `/about`, `/contact`, `/docs`, `/legal`) + root layout
-- `components/` — Header, Footer, Seal (shield emblem), Tag, BackToTop
-- `lib/theme.js` — brand colors, product list, nav links — edit here to update content site-wide
+Corporate website built with Next.js App Router, React, Tailwind and optional Sanity public product content. Development branch: `upgrade`. Production branch: `main`. Use the existing Vercel project `a-factor-edtech`; do not create another project or change DNS.
 
 ## Local development
 
-```bash
-npm install
-npm run dev
+Working directory: `C:\DevCorner\afactor-site`. Node 24.x and pnpm 11.14.0.
+
+```powershell
+Set-Location -LiteralPath 'C:\DevCorner\afactor-site'
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Open http://localhost:3000
+Open http://localhost:3000. For the same QA port used during development:
 
-## Editing content
+```powershell
+pnpm dev --hostname 127.0.0.1 --port 3100
+```
 
-- **Products**: edit the `PRODUCTS` array in `lib/theme.js` — every product card on the
-  homepage and `/products` page pulls from this one list.
-- **Colors**: edit the `T` object in `lib/theme.js`.
-- **Contact email**: currently `hello@afactoredtech.com.ng` — update in `app/contact/page.jsx`.
-- **Docs / Legal pages**: currently placeholders — fill in `app/docs/page.jsx` and
-  `app/legal/page.jsx` once you have real content (CAC certificate details, terms, etc.).
+## Checks
 
-## Products: Sanity CMS with hardcoded fallback
+```powershell
+pnpm test
+pnpm lint
+pnpm build
+pnpm start --hostname 127.0.0.1 --port 3100
+# In another terminal, with the server running:
+pnpm qa:http
+```
 
-Products can come from Sanity, but the site never depends on it being up.
+`qa:http` expects a non-production build and verifies 29 content routes, five 404 cases, canonical/preview metadata, six products and mailto-only contact behaviour. `AFACTOR_QA_URL` can select another preview or local server.
 
-**How the fallback works** (`lib/data.js`):
-1. No `NEXT_PUBLIC_SANITY_PROJECT_ID` set → uses `FALLBACK_PRODUCTS` from `lib/theme.js`.
-2. Env var set but the Sanity request fails (network error, wrong project ID,
-   dataset down) → catches the error, uses `FALLBACK_PRODUCTS`.
-3. Sanity responds but has zero product documents → uses `FALLBACK_PRODUCTS`.
-4. Only when Sanity is reachable **and** has at least one product does the
-   CMS content actually get used.
+Browser checks use Playwright, Chrome and axe. These tools are optional operator dependencies, not shipped application dependencies:
 
-So you can connect Sanity whenever you're ready, and if it's ever
-misconfigured, down, or empty, the site quietly keeps showing the hardcoded
-products instead of breaking or going blank.
+```powershell
+npm install --prefix "$env:TEMP\afactor-v2-qa" --package-lock=false playwright @axe-core/playwright
+$env:AFACTOR_QA_MODULES = "$env:TEMP\afactor-v2-qa\node_modules"
+pnpm qa:browser
+```
 
-**To connect it:**
-1. Create a Sanity project (`npm create sanity@latest` — can live in a
-   separate folder/repo, it doesn't need to be inside this project)
-2. In that Studio, add a `product` document type — see
-   `sanity-schema-example/product.js` for the exact field names this site
-   expects (`name`, `tagline`, `detail`, `status`, `href`, `order`)
-3. Copy `.env.local.example` to `.env.local` and fill in your project ID
-   (find it in sanity.io/manage or `sanity.config.js`)
-4. Add real products in the Studio — once at least one exists, the live
-   site switches over to CMS content automatically (checked every 60s via
-   `export const revalidate = 60` in the page files)
-5. On Vercel, add the same env vars under Project → Settings →
-   Environment Variables so production picks them up too
+The script uses installed Chrome at `C:\Program Files\Google\Chrome\Application\chrome.exe`. Screenshots and raw QA reports are written to ignored `qa-results/`. Keep actual execution results in QA_CHECKLIST.md and DEVELOPMENT_LOG.md; a command listed here is not evidence of a pass.
 
-To go back to hardcoded-only at any time, just remove the env vars — no
-code changes needed.
+## Architecture and content
 
-## Deploying to Vercel
+- `app/`: Home, Products, Services, Portfolio, Research, About, Contact, Docs and Legal; static detail pages for established products/services/projects/research; branded 404 and error boundary.
+- `components/`: shared navigation, footer, page/section introductions, cards, enquiry section and original Seal emblem.
+- `lib/content.js`: local products, services, projects, research and company identity. Update verified content here. Do not invent statistics, registration status, commissioned projects or research outcomes.
+- `lib/data.js`, `lib/sanity.js`, `lib/product-content.mjs`: optional public Sanity products with safe fallback and document validation.
+- `lib/seo.js`: canonical metadata helpers and deployment-environment indexing rules.
+- `tests/`: CMS fallback and link-validation regression tests.
+- `scripts/`: HTTP/browser QA.
 
-1. Push this folder to a GitHub repo (e.g. `MrDolph/afactor-edtech-site`)
-2. Go to vercel.com → New Project → import that repo
-3. Framework preset: Next.js (auto-detected), no extra config needed
-4. Deploy
-5. Once deployed, go to Project → Settings → Domains and add `afactoredtech.com.ng`,
-   then update your domain's DNS (A/CNAME records) to point to Vercel as instructed there
+Navy/gold colours and Fraunces, Inter and IBM Plex Mono fonts retain the original brand. Fonts load from Google Fonts; local serif/sans/monospace fallbacks remain available. Project illustrations are labelled and do not represent actual screenshots.
 
-## Notes
+## Optional Sanity
 
-- The shield emblem is inline SVG (`components/Seal.jsx`), not an image file, so it stays
-  crisp at any size with no extra network request.
-- Fonts (Fraunces, Inter, IBM Plex Mono) load via Google Fonts `@import` in
-  `app/globals.css`.
+Use `.env.local.example` as the configuration reference. `NEXT_PUBLIC_SANITY_PROJECT_ID` and `NEXT_PUBLIC_SANITY_DATASET` identify public content; no write token is used. Never add private keys or tokens to client variables or Git.
+
+Absent or invalid configuration, failed fetches, empty responses and unusable documents use local content. Partial CMS catalogues retain the six established platforms, with local detail metadata merged for recognised names/URLs. CMS URLs must be HTTPS without embedded credentials. Catalogue pages and product details revalidate every 60 seconds. `sanity-schema-example/product.js` remains the reference product schema; additional sections currently use local content.
+
+## Contact and SEO
+
+Owner-confirmed email: `hello@a-factoredtechsolutions.com.ng`. Contact links open the visitor’s email application and never send automatically. No form or form backend is claimed.
+
+Canonical production URL: https://www.a-factoredtechsolutions.com.ng. Only `VERCEL_ENV=production` allows indexing. Local and Preview builds return noindex metadata and X-Robots-Tag, and disallow crawling. Do not manually set a Preview deployment to production mode.
+
+## Staging and production
+
+After checks and diff review, publish validated commits to `origin/upgrade`. Verify that the existing Vercel Git integration produces a Preview for the exact branch and commit. If it does not, investigate before changing project-wide settings; any manual deployment must use the existing project’s Git connection and the exact upgrade commit.
+
+Existing Vercel settings require sign-in for preview URLs. Keep protection enabled; the owner can review through their Vercel account. Record the actual deployment URL, commit, status and access limitations.
+
+`main`, production deployments, DNS, aliases and production environment settings remain unchanged during this phase. Owner design review and explicit production approval are required before merge or release.
+
+See PRD.md, IMPLEMENTATION_PLAN.md, DEVELOPMENT_LOG.md, CHANGELOG.md and QA_CHECKLIST.md for requirements and current evidence.
