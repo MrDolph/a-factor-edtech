@@ -11,3 +11,5 @@
 7. Review diffs and commit/push validated changes to upgrade. Verify existing a-factor-edtech Preview, commit, branch, URL and owner access. Stop for production review; never merge main or promote automatically.
 
 Open decisions: correct contact email; which proposed services are available commercially; current product statuses; registration evidence; project screenshots and verified outcomes. These do not block local scaffolding but block unsupported publication claims.
+
+Current checkpoint: implementation and local QA complete; upgrade runtime 9410f20 published to existing Vercel Preview and authenticated HTTP checks passed. Next phase is owner browser access/design acceptance, followed by requested revisions. Main merge and production release still need explicit approval.

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-17",
+  "project": "a-factor-edtech",
+  "projectId": "prj_OTIWE5cMKeNevRttx0BwuM8BJ3HC",
+  "deploymentId": "dpl_38XNGLF51aJtbjG3218ddyd3Qu99",
+  "url": "https://a-factor-edtech-34ngquj0i-a-factoracademys-projects.vercel.app/",
+  "branch": "upgrade",
+  "sourceCommit": "9410f20583db0f9cf57bd1ce2a255c67f8cc679a",
+  "state": "READY",
+  "environment": "preview",
+  "source": "existing Git integration",
+  "home": {
+    "status": 200,
+    "hero": true,
+    "noindex": true,
+    "canonical": "https://www.a-factoredtechsolutions.com.ng"
+  },
+  "checks": [
+    {
+      "path": "/products",
+      "status": 200,
+      "success": true,
+      "heading": "Practical ideas. Purpose-built platforms.",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 6,
+      "confirmedEmail": true,
+      "contactForm": false
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "success": true,
+      "heading": "The right thinking. The right tools.",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 0,
+      "confirmedEmail": true,
+      "contactForm": false
+    },
+    {
+      "path": "/portfolio",
+      "status": 200,
+      "success": true,
+      "heading": "Work with a story behind it.",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 0,
+      "confirmedEmail": true,
+      "contactForm": false
+    },
+    {
+      "path": "/research",
+      "status": 200,
+      "success": true,
+      "heading": "Better questions. New possibilities.",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 0,
+      "confirmedEmail": true,
+      "contactForm": false
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "success": true,
+      "heading": "What do you have in mind?",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 0,
+      "confirmedEmail": true,
+      "contactForm": false
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "success": true,
+      "noindex": false,
+      "robotsDisallow": true,
+      "products": 0,
+      "confirmedEmail": false,
+      "contactForm": false
+    },
+    {
+      "path": "/not-a-page",
+      "status": 404,
+      "success": true,
+      "heading": "This page is stillan undiscovered possibility.",
+      "noindex": true,
+      "robotsDisallow": false,
+      "products": 0,
+      "confirmedEmail": true,
+      "contactForm": false
+    }
+  ],
+  "access": "Existing Vercel sign-in protection retained; authenticated connector HTTP verification passed. Owner browser access and design acceptance remain pending.",
+  "productionUnchanged": true,
+  "limitations": [
+    "Live hosted interactions and owner review not independently observed; browser interaction QA was local against the same application build.",
+    "No production release, main merge, domain/environment change or separate Vercel project."
+  ]
+}

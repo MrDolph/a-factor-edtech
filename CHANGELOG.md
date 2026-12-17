@@ -9,3 +9,5 @@ Added project requirements, operating instructions, phased implementation plan, 
 Owner approved implementation/staging approach, contact email and Next.js security upgrade. Added expanded corporate sections and detail routes, responsive brand/navigation, qualified content, safe CMS fallback and preview SEO protections. Production/main unchanged. QA and deployment evidence will be recorded after execution.
 
 Local V2 validation completed: Next 15.5.31 build, ESLint, eight regressions, frozen install, route/preview SEO checks and automated browser/accessibility checks passed. Full dependency audit reported no advisories. Staging publication pending; main/production unchanged.
+
+Preview source 9410f20 published to upgrade and READY in the existing Vercel project. Authenticated hosted route/SEO/contact checks passed; owner review pending. Production remains unchanged. See docs/evaluation/v2-preview-2026-12-17.json.

@@ -19,7 +19,7 @@ Measured on 2026-12-17. See docs/evaluation/v2-local-2026-12-17.json and DEVELOP
 - [x] External URLs checked read-only: seven titled pages reached; three WordPress browser challenges and one voucher-site timeout remain qualified.
 - [x] Existing Vercel project/current main production deployment verified; Preview SSO protection retained.
 - [x] Reviewed staged file list and diff; raw QA output/screenshots ignored.
-- [ ] Exact upgrade commit Preview deployment and authenticated HTTP verification.
+- [x] Exact upgrade runtime commit 9410f20 Preview READY; authenticated hosted route/SEO/contact checks passed.
 - [ ] Owner preview access and design acceptance.
 
 Not claimed: full product feature verification, live CMS dataset audit, delivered enquiry email, screen-reader audit, comprehensive accessibility certification or performance audit. ESLint 9 is deprecated upstream but retained for Next 15 compatibility. Production release is not approved.
