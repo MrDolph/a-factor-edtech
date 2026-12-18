@@ -1384,3 +1384,67 @@ p {
     transform: none;
   }
 }
+
+.whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 13px 17px;
+  font: 600 12px/1.4 var(--sans);
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+.whatsapp-link svg {
+  flex-shrink: 0;
+}
+.whatsapp-floating {
+  position: fixed;
+  right: 24px;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  color: var(--cream);
+  background: var(--navy);
+  border-color: #e8c77e55;
+  border-radius: 28px;
+  box-shadow: 0 8px 25px #050d1a30;
+}
+.whatsapp-floating svg {
+  color: #70e29b;
+}
+.whatsapp-floating:hover {
+  background: #13294f;
+  border-color: var(--light-gold);
+}
+.whatsapp-contact {
+  background: #166a43;
+  color: #fff;
+  margin-top: 14px;
+}
+.whatsapp-contact:hover {
+  background: #105435;
+}
+.whatsapp-contact-panel {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+  margin-top: 30px;
+}
+.whatsapp-contact-panel > p:not(.eyebrow) {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.whatsapp-contact-panel .whatsapp-number {
+  font-family: var(--mono);
+}
+/* Leave room for the fixed contact action when the footer is in view. */
+.site-footer {
+  padding-bottom: 100px;
+}
+@media (max-width: 600px) {
+  .whatsapp-floating {
+    right: 20px;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}

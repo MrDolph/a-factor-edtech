@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18T13:39:06.883Z",
+  "results": [
+    {
+      "width": 1440,
+      "route": "/",
+      "linkCount": 1,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "linkCount": 2,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "linkCount": 1,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "linkCount": 2,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "linkCount": 1,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "linkCount": 2,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "linkCount": 1,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "linkCount": 2,
+      "controlsSeparated": true,
+      "horizontalOverflow": false,
+      "violations": []
+    }
+  ],
+  "pageErrors": [],
+  "keyboardActivation": true,
+  "externalNavigationIntercepted": true,
+  "noAutomaticNavigation": true,
+  "messagesSent": 0,
+  "scope": "Local Chrome on development server; targeted checks, not a full regression rerun",
+  "lint": "pnpm lint exited 0",
+  "hosting": "Preview publication pending",
+  "businessNumber": "+2348137872189"
+}

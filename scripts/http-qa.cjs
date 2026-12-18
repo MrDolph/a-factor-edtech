@@ -59,6 +59,7 @@ const assert = require("node:assert/strict");
   ).text();
   assert(contact.includes("Software%20enquiry"));
   assert(!contact.includes("<form"));
+  assert(contact.includes("https://wa.me/2348137872189?text="));
   const products = await (await fetch(base + "/products")).text();
   assert.equal((products.match(/class="product-card"/g) || []).length, 6);
   const report = {
@@ -67,7 +68,7 @@ const assert = require("node:assert/strict");
     routes: results,
     previewRobots: true,
     confirmedEmail: true,
-    contactMailtoOnly: true,
+    contactEmailAndWhatsApp: true,
     products: 6,
   };
   fs.mkdirSync("qa-results", { recursive: true });

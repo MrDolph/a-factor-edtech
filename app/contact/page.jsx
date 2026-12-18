@@ -1,4 +1,5 @@
 import PageIntro from "@/components/PageIntro";
+import WhatsAppLink from "@/components/WhatsAppLink";
 import { COMPANY } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata(
@@ -60,6 +61,15 @@ export default async function Contact({ searchParams }) {
             <div className="detail-notice">
               This link opens your email application. No enquiry is sent
               automatically, and this website does not collect form submissions.
+            </div>
+            <div className="whatsapp-contact-panel">
+              <p className="eyebrow">PREFER A QUICK CONVERSATION?</p>
+              <WhatsAppLink />
+              <p className="whatsapp-number">{COMPANY.whatsappDisplay}</p>
+              <p>
+                WhatsApp opens with a suggested message. Review and send it when
+                you’re ready.
+              </p>
             </div>
             <p className="catalogue-note">
               Based in Nigeria. Open to conversations with institutions,

@@ -2,6 +2,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
+import WhatsAppLink from "@/components/WhatsAppLink";
 import { COMPANY } from "@/lib/content";
 import { isProduction } from "@/lib/seo";
 import { serializeJsonLd } from "@/lib/structured-data.mjs";
@@ -55,6 +56,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <WhatsAppLink floating />
         <BackToTop />
       </body>
     </html>

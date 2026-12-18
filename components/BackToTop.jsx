@@ -30,7 +30,7 @@ export default function BackToTop() {
       className="afactor-btn"
       style={{
         position: "fixed",
-        bottom: 24,
+        bottom: "calc(88px + env(safe-area-inset-bottom, 0px))",
         right: 24,
         width: 46,
         height: 46,

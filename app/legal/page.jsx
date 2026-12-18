@@ -26,10 +26,11 @@ export default function Legal() {
             </p>
             <h2>Contact and information handling</h2>
             <p>
-              The contact links open your email application. This website has no
-              enquiry submission form. Avoid sending passwords, confidential
-              academic records or other sensitive information in an initial
-              enquiry.
+              Email links open your email application. WhatsApp links open the
+              external WhatsApp service with a suggested message that you choose
+              whether to send. This website has no enquiry submission form.
+              Avoid sending passwords, confidential academic records or other
+              sensitive information in an initial enquiry.
             </p>
             <h2>External platforms</h2>
             <p>

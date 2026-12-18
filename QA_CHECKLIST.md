@@ -31,3 +31,12 @@ Not claimed: full product feature verification, live CMS dataset audit, delivere
 - [x] Configured pnpm lint passed.
 - [ ] Updated Preview publication verification.
 - [ ] Explicit production release approval (still required).
+
+## 2026-12-18 WhatsApp refinement
+
+- [x] Owner approved business number and click-to-chat design.
+- [x] Configured lint passed.
+- [x] Eight Chrome views: correct links/message, mobile/desktop spacing, no horizontal overflow, no axe violations or page errors.
+- [x] Keyboard activation opens a new tab; test navigation intercepted, zero messages sent and no automatic WhatsApp requests.
+- [x] Contact/privacy documentation updated; email retained, no form/backend introduced.
+- [ ] Updated existing-project Preview/cloud build and hosted WhatsApp markup verification.

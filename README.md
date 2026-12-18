@@ -29,7 +29,7 @@ pnpm start --hostname 127.0.0.1 --port 3100
 pnpm qa:http
 ```
 
-`qa:http` expects a non-production build and verifies 29 content routes, five 404 cases, canonical/preview metadata, six products and mailto-only contact behaviour. `AFACTOR_QA_URL` can select another preview or local server.
+`qa:http` expects a non-production build and verifies 29 content routes, five 404 cases, canonical/preview metadata, six products and email/WhatsApp contact links. `AFACTOR_QA_URL` can select another preview or local server.
 
 Browser checks use Playwright, Chrome and axe. These tools are optional operator dependencies, not shipped application dependencies:
 
@@ -61,7 +61,7 @@ Absent or invalid configuration, failed fetches, empty responses and unusable do
 
 ## Contact and SEO
 
-Owner-confirmed email: `hello@a-factoredtechsolutions.com.ng`. Contact links open the visitor’s email application and never send automatically. No form or form backend is claimed.
+Owner-confirmed email: `hello@a-factoredtechsolutions.com.ng`. Email links open the visitor’s email application. WhatsApp links use the owner-approved business number +234 813 787 2189 and a suggested enquiry message; visitors choose whether to send it. No message is sent automatically. The floating action and Contact-page link use standard HTTPS click-to-chat links, with no embedded chat SDK. No form or form backend is claimed.
 
 Canonical production URL: https://www.a-factoredtechsolutions.com.ng. Only `VERCEL_ENV=production` allows indexing. Local and Preview builds return noindex metadata and X-Robots-Tag, and disallow crawling. Do not manually set a Preview deployment to production mode.
 
