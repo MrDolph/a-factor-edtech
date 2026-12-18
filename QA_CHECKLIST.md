@@ -23,3 +23,11 @@ Measured on 2026-12-17. See docs/evaluation/v2-local-2026-12-17.json and DEVELOP
 - [ ] Owner preview access and design acceptance.
 
 Not claimed: full product feature verification, live CMS dataset audit, delivered enquiry email, screen-reader audit, comprehensive accessibility certification or performance audit. ESLint 9 is deprecated upstream but retained for Next 15 compatibility. Production release is not approved.
+
+## 2026-12-18 logo refinement
+
+- [x] Owner reports Preview access and positive design review; requests original rotating-logo behaviour.
+- [x] Local Chrome confirms hero rotation (40 seconds, infinite, changing transform), static header/footer and reduced-motion override; no page errors.
+- [x] Configured pnpm lint passed.
+- [ ] Updated Preview publication verification.
+- [ ] Explicit production release approval (still required).

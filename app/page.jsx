@@ -49,7 +49,7 @@ export default async function Home() {
             <div className="orbit" />
             <div className="orbit second" />
             <div className="hero-emblem">
-              <Seal size={245} spin={false} />
+              <Seal size={245} spin />
             </div>
             <div className="orbit-card one">
               <span>01 / SOFTWARE</span>

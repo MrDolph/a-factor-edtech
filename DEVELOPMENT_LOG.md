@@ -43,3 +43,11 @@ Source commit 9410f20583db0f9cf57bd1ce2a255c67f8cc679a pushed to upgrade. Existi
 Authenticated Vercel HTTP checks passed: home, products, services, portfolio, research and contact 200; six products visible; confirmed contact email/no form; robots disallow; branded unknown route 404; noindex metadata/header and production canonical verified. Existing Vercel SSO protection retained. Temporary connector access links were kept out of documentation and Git. Owner browser access and design acceptance remain pending.
 
 Production deployment remains dpl_ALgVxdwS2snNtnqztTkjENWcZJJB from main/ebf4c226772f2009e01e001d39bbf32df56f3caa by final native production-deployment query. No main merge, production promotion, new Vercel project, DNS/domain/environment change, paid dependency or message sending. Safe deployment evidence docs/evaluation/v2-preview-2026-12-17.json. This follow-up commit contains documentation/evidence only; runtime source remains the tested 9410f20 implementation.
+
+## 2026-12-18: Homepage logo rotation restored
+
+Owner reviewed the Preview positively and asked about the original rotating logo. Enabled the existing Seal spin prop only for the large homepage logo; header/footer remain stationary. No artwork, animation speed or other layout changed. Existing reduced-motion CSS retained.
+
+Actual local Chrome check passed: afactor-spin, 40-second duration, infinite iteration, transform changed over 600 ms; header/footer animation names none; emulated reduced-motion animation none; no page errors. Safe evidence docs/evaluation/logo-rotation-2026-12-18.json. Direct node invocation of ESLint could not resolve eslint-plugin-react-hooks; configured pnpm lint rerun pending. Cloud Preview publication/build verification pending. No main merge or production release approval inferred from positive design feedback.
+
+Configured pnpm lint exited 0. Browser evidence and one-line source diff reviewed; publishing this refinement to upgrade for automatic existing-project Preview build. Full prior build/route suite is historical evidence; only targeted browser and lint checks were rerun locally for this boolean prop change.

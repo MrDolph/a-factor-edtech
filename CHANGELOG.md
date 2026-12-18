@@ -11,3 +11,7 @@ Owner approved implementation/staging approach, contact email and Next.js securi
 Local V2 validation completed: Next 15.5.31 build, ESLint, eight regressions, frozen install, route/preview SEO checks and automated browser/accessibility checks passed. Full dependency audit reported no advisories. Staging publication pending; main/production unchanged.
 
 Preview source 9410f20 published to upgrade and READY in the existing Vercel project. Authenticated hosted route/SEO/contact checks passed; owner review pending. Production remains unchanged. See docs/evaluation/v2-preview-2026-12-17.json.
+
+## 2026-12-18
+
+Restored original slow rotation on homepage hero logo. Header/footer remain still; reduced-motion disables animation. Local browser check passed. Preview publication pending; main/production unchanged.

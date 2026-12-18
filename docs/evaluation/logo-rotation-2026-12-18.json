@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18T10:52:26.918Z",
+  "normalAnimation": "afactor-spin",
+  "duration": "40s",
+  "iterations": "infinite",
+  "transformChanged": true,
+  "headerAndFooter": [
+    "none",
+    "none"
+  ],
+  "reducedMotion": "none",
+  "pageErrors": [],
+  "scope": "Local Chrome check against development server; hosted publication pending",
+  "change": "Enable existing 40-second animation on homepage hero Seal only"
+}
