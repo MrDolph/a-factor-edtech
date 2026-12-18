@@ -1435,9 +1435,6 @@ p {
   color: var(--muted);
   margin-top: 12px;
 }
-.whatsapp-contact-panel .whatsapp-number {
-  font-family: var(--mono);
-}
 /* Leave room for the fixed contact action when the footer is in view. */
 .site-footer {
   padding-bottom: 100px;

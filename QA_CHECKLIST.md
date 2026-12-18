@@ -40,3 +40,9 @@ Not claimed: full product feature verification, live CMS dataset audit, delivere
 - [x] Keyboard activation opens a new tab; test navigation intercepted, zero messages sent and no automatic WhatsApp requests.
 - [x] Contact/privacy documentation updated; email retained, no form/backend introduced.
 - [ ] Updated existing-project Preview/cloud build and hosted WhatsApp markup verification.
+
+## 2026-12-18 button-only WhatsApp presentation
+
+- [x] No WhatsApp number in visible homepage/Contact text; one/two WhatsApp links retain the intended account destination.
+- [x] Configured lint passed; no WhatsApp request or message sent.
+- [ ] Updated Preview deployment and hosted text/link check.

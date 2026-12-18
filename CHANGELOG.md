@@ -19,3 +19,5 @@ Restored original slow rotation on homepage hero logo. Header/footer remain stil
 ## 2026-12-18 WhatsApp contact
 
 Added floating and Contact-page WhatsApp business links for owner-approved +234 813 787 2189, with suggested enquiry text, separated back-to-top action and updated contact/privacy copy. Targeted lint and eight responsive browser/accessibility views passed; keyboard navigation intercepted with no message sent. Preview publication pending; main unchanged.
+
+Removed visible WhatsApp phone-number text at owner request; retained both click-to-chat buttons and destination. Targeted local DOM/link checks and lint passed; Preview update pending.

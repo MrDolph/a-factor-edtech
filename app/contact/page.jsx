@@ -65,7 +65,6 @@ export default async function Contact({ searchParams }) {
             <div className="whatsapp-contact-panel">
               <p className="eyebrow">PREFER A QUICK CONVERSATION?</p>
               <WhatsAppLink />
-              <p className="whatsapp-number">{COMPANY.whatsappDisplay}</p>
               <p>
                 WhatsApp opens with a suggested message. Review and send it when
                 you’re ready.
