@@ -25,3 +25,7 @@ Removed visible WhatsApp phone-number text at owner request; retained both click
 ## 2026-12-18 production release preparation
 
 Made the floating WhatsApp action a compact 48px icon with accessible name and native hover label; retained full Contact-page button. Owner explicitly authorised main merge/live publication after this refinement. Eight responsive Chrome/axe views, regression suite 8/8 and current zero-advisory dependency audit passed. Final production build/routes, merge and deployment remain pending until measured.
+
+## V2 released — 2026-12-18
+
+Merged approved upgrade into main (f79c617) and verified production READY on the existing domain: https://www.a-factoredtechsolutions.com.ng. Compact WhatsApp icon, full Contact-page button and rotating hero logo included. Public production routes/indexing/contact checks and live desktop/mobile checks passed. No DNS or hosting-setting changes. See docs/evaluation/production-release-2026-12-18.json.

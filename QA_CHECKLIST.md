@@ -22,7 +22,7 @@ Measured on 2026-12-17. See docs/evaluation/v2-local-2026-12-17.json and DEVELOP
 - [x] Exact upgrade runtime commit 9410f20 Preview READY; authenticated hosted route/SEO/contact checks passed.
 - [ ] Owner preview access and design acceptance.
 
-Not claimed: full product feature verification, live CMS dataset audit, delivered enquiry email, screen-reader audit, comprehensive accessibility certification or performance audit. ESLint 9 is deprecated upstream but retained for Next 15 compatibility. Production release is not approved.
+Not claimed: full product feature verification, live CMS dataset audit, delivered enquiry email, screen-reader audit, comprehensive accessibility certification or performance audit. ESLint 9 is deprecated upstream but retained for Next 15 compatibility. Production approval was pending at that historical checkpoint; the owner approved this release on 2026-12-18 and its measured results are recorded below.
 
 ## 2026-12-18 logo refinement
 
@@ -54,7 +54,7 @@ Not claimed: full product feature verification, live CMS dataset audit, delivere
 - [x] Eight corrected Chrome/axe checks at 1440/768/390/320: no errors, no overflow/violations, keyboard focus and separation from back-to-top verified. First harness setup failure is recorded in the log.
 - [x] Existing Node regression suite 8/8; current full dependency audit zero advisories.
 - [x] Final production-mode build exited 0 (37/37); local production HTTP checks passed 29 content routes, five 404s and indexing/contact assertions.
-- [ ] Reviewed upgrade commit, main merge and existing-project production deployment.
-- [ ] Public-domain production checks and release evidence.
+- [x] Reviewed upgrade 32c524d merged as f79c617; existing-project production deployment READY.
+- [x] Public-domain checks passed: 29 content routes, five 404s, indexing/canonical/contact checks and four live Chrome desktop/mobile views; evidence recorded.
 
 This dated approval supersedes earlier pending production-approval entries. No independent screen-reader certification, private-data transfer, messaging action or DNS change is included.

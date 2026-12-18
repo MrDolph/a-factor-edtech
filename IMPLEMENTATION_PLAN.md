@@ -17,3 +17,5 @@ Current checkpoint: implementation and local QA complete; upgrade runtime 9410f2
 ## 2026-12-18 release authorisation
 
 Owner explicitly approved merging upgrade into main and making V2 live, conditional on first making the floating WhatsApp action less intrusive. Implement a compact accessible icon, retain the full Contact-page button, validate layout/accessibility and a production-mode build, then merge through normal Git history and allow the existing Vercel main integration to publish. Verify the custom domain, indexing and application routes. No DNS, hosting project, paid resource or credential changes are included. Earlier pending-release checkpoints are historical after this authorisation; record actual deployment results separately.
+
+Completed 2026-12-18: compact icon and production build/route checks passed; authorised upgrade merged into main as f79c617; existing-project production READY and public-domain checks passed. Remaining work is optional future refinement/CMS expansion and external demonstration/product verification noted in evidence, not a blocker to this bounded corporate-site release. Future main changes still require approval.

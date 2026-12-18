@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "status": "pre-merge validation passed; preview and release pending",
+  "status": "production release verified",
   "approval": "Owner explicitly authorised merge of upgrade into main and production release after making WhatsApp less intrusive.",
   "change": "Replace wide floating WhatsApp pill with 48px circular icon; retain accessible name/hover label and full Contact-page button; phone remains absent from visible page text.",
   "browser": {
@@ -113,8 +113,24 @@
     "indexingRulesVerified": true,
     "products": 6
   },
-  "merge": "not performed",
-  "deployment": "not performed",
+  "merge": {
+    "commit": "f79c6174bebf2e71ec937a9bfe5700185191aa23",
+    "sourceUpgradeCommit": "32c524d1d5a2f14e9a0bd9c77b6d92ad3f29762b",
+    "reviewedTreeMatches": true
+  },
+  "deployment": {
+    "id": "dpl_764o7rFL1y3tN7hML1Nz4wJtDoWC",
+    "state": "READY",
+    "target": "production",
+    "branch": "main",
+    "commit": "f79c6174bebf2e71ec937a9bfe5700185191aa23",
+    "publicUrl": "https://www.a-factoredtechsolutions.com.ng",
+    "aliases": [
+      "www.a-factoredtechsolutions.com.ng",
+      "a-factoredtechsolutions.com.ng",
+      "a-factor-edtech.vercel.app"
+    ]
+  },
   "limitations": [
     "Automated Chrome/axe checks are not comprehensive accessibility certification.",
     "Compact fixed icon takes less space; no claim that underlying content can never pass beneath it.",
@@ -134,6 +150,71 @@
     "qa-results/http-production-local.json": "81b37d75e45f28d1bb7d2650fd7d1b7df80b9df26a1b15dc7f3cc27c7bf1b85e",
     "qa-results/release-unit.log": "716491b46d3f7edb4bb9fc074f3b42fde6b8ccc19863cf762acc2851c3da5d83",
     "qa-results/release-lint.log": "77b3b17e0f0d5d2b0e95c3ea0221b34e56b6f736de1d2cb114a0ba57b054d79d",
-    "qa-results/release-audit.json": "8e94073dc191fc87ce1a7ae40b2ac4e0258aa3308d67724d6a4fcc1b937fbc87"
-  }
+    "qa-results/release-audit.json": "8e94073dc191fc87ce1a7ae40b2ac4e0258aa3308d67724d6a4fcc1b937fbc87",
+    "qa-results/http-production-live.json": "addd412caa2f5f4a5f968111d625101fb3ffee36cc3bcdc1cd82d6ea7fd906ed",
+    "qa-results/production-browser-2026-12-18.json": "8ea63e3325cd0452ef94b601eb934e5eab9ff8a53d802c6ff3f1361ef499f011"
+  },
+  "preview": {
+    "deploymentId": "dpl_4G5wTWctMYHYaurLAKz42u3ieeQt",
+    "state": "READY",
+    "authenticatedHomeCheck": "200; compact icon/accessible label/link present; noindex retained"
+  },
+  "hostedHttp": {
+    "contentRoutes": 29,
+    "notFoundRoutes": 5,
+    "indexingRulesVerified": true,
+    "products": 6,
+    "confirmedEmail": true,
+    "contactEmailAndWhatsApp": true
+  },
+  "hostedBrowser": {
+    "date": "2026-12-18T14:07:16.506Z",
+    "base": "https://www.a-factoredtechsolutions.com.ng",
+    "results": [
+      {
+        "width": 1440,
+        "route": "/",
+        "status": 200,
+        "compactIcon": "48x48",
+        "correctLink": true,
+        "noVisibleNumber": true,
+        "controlsSeparated": true,
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "route": "/contact",
+        "status": 200,
+        "compactIcon": "48x48",
+        "correctLink": true,
+        "noVisibleNumber": true,
+        "controlsSeparated": true,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "route": "/",
+        "status": 200,
+        "compactIcon": "48x48",
+        "correctLink": true,
+        "noVisibleNumber": true,
+        "controlsSeparated": true,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "route": "/contact",
+        "status": 200,
+        "compactIcon": "48x48",
+        "correctLink": true,
+        "noVisibleNumber": true,
+        "controlsSeparated": true,
+        "overflow": false
+      }
+    ],
+    "pageErrors": [],
+    "messagesSent": 0
+  },
+  "noSettingsChanges": true,
+  "bookkeeping": "Follow-up documentation commit does not change runtime source; it records this verified production application release."
 }

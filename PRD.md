@@ -1,6 +1,6 @@
 # Product requirements: A-Factor V2
 
-Status: owner accepted the design and authorised production release on 2026-12-18 after reducing WhatsApp intrusion and passing checks. Deployment verification pending.
+Status: owner-approved V2 release verified live on 2026-12-18 after compact WhatsApp refinement. Future production changes require their own approval.
 
 Reposition A-Factor EdTech Solutions as a multidisciplinary software, education and research company, retaining its educational foundation and navy/gold identity. Deliver a functional Vercel Preview from upgrade for owner review; production release is separately gated.
 
