@@ -1400,6 +1400,10 @@ p {
   flex-shrink: 0;
 }
 .whatsapp-floating {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  gap: 0;
   position: fixed;
   right: 24px;
   bottom: calc(24px + env(safe-area-inset-bottom, 0px));
@@ -1407,7 +1411,7 @@ p {
   color: var(--cream);
   background: var(--navy);
   border-color: #e8c77e55;
-  border-radius: 28px;
+  border-radius: 50%;
   box-shadow: 0 8px 25px #050d1a30;
 }
 .whatsapp-floating svg {

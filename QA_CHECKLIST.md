@@ -46,3 +46,15 @@ Not claimed: full product feature verification, live CMS dataset audit, delivere
 - [x] No WhatsApp number in visible homepage/Contact text; one/two WhatsApp links retain the intended account destination.
 - [x] Configured lint passed; no WhatsApp request or message sent.
 - [ ] Updated Preview deployment and hosted text/link check.
+
+## 2026-12-18 production release checks
+
+- [x] Explicit owner approval for main merge/live publication after WhatsApp refinement.
+- [x] Compact 48px circular icon, accessible name/native hover label and full Contact-page action retained; no visible phone number.
+- [x] Eight corrected Chrome/axe checks at 1440/768/390/320: no errors, no overflow/violations, keyboard focus and separation from back-to-top verified. First harness setup failure is recorded in the log.
+- [x] Existing Node regression suite 8/8; current full dependency audit zero advisories.
+- [x] Final production-mode build exited 0 (37/37); local production HTTP checks passed 29 content routes, five 404s and indexing/contact assertions.
+- [ ] Reviewed upgrade commit, main merge and existing-project production deployment.
+- [ ] Public-domain production checks and release evidence.
+
+This dated approval supersedes earlier pending production-approval entries. No independent screen-reader certification, private-data transfer, messaging action or DNS change is included.

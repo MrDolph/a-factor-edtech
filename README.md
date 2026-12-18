@@ -74,3 +74,5 @@ Existing Vercel settings require sign-in for preview URLs. Keep protection enabl
 `main`, production deployments, DNS, aliases and production environment settings remain unchanged during this phase. Owner design review and explicit production approval are required before merge or release.
 
 See PRD.md, IMPLEMENTATION_PLAN.md, DEVELOPMENT_LOG.md, CHANGELOG.md and QA_CHECKLIST.md for requirements and current evidence.
+
+Production release checkpoint (2026-12-18): the owner explicitly authorised merging upgrade into main after the compact WhatsApp refinement and release checks. The existing Vercel main Git integration is the production release path. This permission is specific to this release, not blanket approval for future main changes, project settings, DNS or paid resources. Actual outcomes are recorded in DEVELOPMENT_LOG.md and docs/evaluation/production-release-2026-12-18.json. Use AFACTOR_QA_ENV=production with qa:http for production robots/header assertions; the default remains Preview protection checks.

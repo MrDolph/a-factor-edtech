@@ -7,6 +7,7 @@ export default function WhatsAppLink({ floating = false }) {
           ? "whatsapp-link whatsapp-floating"
           : "whatsapp-link whatsapp-contact"
       }
+      title={floating ? "Chat on WhatsApp" : undefined}
       href={WHATSAPP_URL}
       target="_blank"
       rel="noopener noreferrer"
@@ -31,8 +32,8 @@ export default function WhatsAppLink({ floating = false }) {
           fill="currentColor"
         />
       </svg>
-      <span>Chat on WhatsApp</span>
-      <span aria-hidden="true">↗</span>
+      <span className={floating ? "sr-only" : undefined}>Chat on WhatsApp</span>
+      {!floating && <span aria-hidden="true">↗</span>}
     </a>
   );
 }

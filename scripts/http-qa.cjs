@@ -2,6 +2,7 @@ const fs = require("fs");
 const assert = require("node:assert/strict");
 (async () => {
   const base = process.env.AFACTOR_QA_URL || "http://127.0.0.1:3100";
+  const production = process.env.AFACTOR_QA_ENV === "production";
   const sitemap = await (await fetch(base + "/sitemap.xml")).text();
   const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
     (m) => new URL(m[1]).pathname,
@@ -15,10 +16,19 @@ const assert = require("node:assert/strict");
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, route + " h1");
     assert(html.includes('id="main-content"'), route + " main");
     assert(
-      html.includes('name="robots" content="noindex, nofollow"'),
-      route + " preview metadata",
+      html.includes(
+        production
+          ? 'name="robots" content="index, follow"'
+          : 'name="robots" content="noindex, nofollow"',
+      ),
+      route + " indexing metadata",
     );
-    assert.equal(r.headers.get("x-robots-tag"), "noindex, nofollow");
+    if (production)
+      assert(
+        !r.headers.get("x-robots-tag")?.includes("noindex"),
+        route + " production header",
+      );
+    else assert.equal(r.headers.get("x-robots-tag"), "noindex, nofollow");
     const canonical = html.match(/<link rel="canonical" href="([^"]+)"/);
     assert.equal(
       new URL(canonical[1]).href,
@@ -53,7 +63,15 @@ const assert = require("node:assert/strict");
     results.push({ route, status: 404 });
   }
   const robots = await (await fetch(base + "/robots.txt")).text();
-  assert(robots.includes("Disallow: /"));
+  assert(
+    production
+      ? robots.includes("Allow: /") &&
+          !robots.includes("Disallow: /") &&
+          robots.includes(
+            "https://www.a-factoredtechsolutions.com.ng/sitemap.xml",
+          )
+      : robots.includes("Disallow: /"),
+  );
   const contact = await (
     await fetch(base + "/contact?topic=Software%20enquiry")
   ).text();
@@ -66,7 +84,8 @@ const assert = require("node:assert/strict");
     date: new Date().toISOString(),
     base,
     routes: results,
-    previewRobots: true,
+    environment: production ? "production" : "preview",
+    indexingRulesVerified: true,
     confirmedEmail: true,
     contactEmailAndWhatsApp: true,
     products: 6,

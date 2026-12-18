@@ -1,6 +1,6 @@
 # Product requirements: A-Factor V2
 
-Status: implementation approved by owner; design acceptance and production release pending. Date: 2026-12-17.
+Status: owner accepted the design and authorised production release on 2026-12-18 after reducing WhatsApp intrusion and passing checks. Deployment verification pending.
 
 Reposition A-Factor EdTech Solutions as a multidisciplinary software, education and research company, retaining its educational foundation and navy/gold identity. Deliver a functional Vercel Preview from upgrade for owner review; production release is separately gated.
 
@@ -12,4 +12,4 @@ Retain optional Sanity products and reliable unconfigured/error/empty fallbacks.
 
 Use https://www.a-factoredtechsolutions.com.ng as production canonical. Prevent preview indexing. Confirm email ownership before changing conflicting addresses. Preserve mailto contact until a deliberately configured backend exists; never simulate a working form.
 
-Acceptance: existing/new routes render, six products retained, usable navigation across mobile/tablet/desktop, keyboard access and reduced-motion support, safe metadata and CMS fallback, successful production build, documented test evidence, correct upgrade commit attached to existing-project Preview, owner can access staging. No production changes.
+Acceptance: existing/new routes render, six products retained, usable navigation across mobile/tablet/desktop, keyboard access and reduced-motion support, safe metadata and CMS fallback, successful production build, documented test evidence, correct upgrade commit attached to existing-project Preview, owner can access staging. Production publication requires the explicit owner approval recorded in DEVELOPMENT_LOG.md.

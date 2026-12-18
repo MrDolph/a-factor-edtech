@@ -1,6 +1,6 @@
 # A-Factor V2 operating instructions
 
-Work only in C:\DevCorner\afactor-site on upgrade, tracking origin/upgrade. Preserve user changes. The production branch is main; do not merge, deploy production, change DNS or production settings without explicit owner approval.
+Develop in C:\DevCorner\afactor-site on upgrade, tracking origin/upgrade. Preserve user changes. The production branch is main; merge and release to main only with explicit owner approval. Do not change DNS or production settings without specific authorisation.
 
 Read PRD.md, IMPLEMENTATION_PLAN.md, QA_CHECKLIST.md and DEVELOPMENT_LOG.md before substantive work. Verify Git state rather than relying on historical checkpoints.
 
