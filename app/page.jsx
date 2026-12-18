@@ -1,188 +1,230 @@
 import Link from "next/link";
 import Seal from "@/components/Seal";
-import Tag from "@/components/Tag";
-import { T } from "@/lib/theme";
+import SectionHeading from "@/components/SectionHeading";
+import ProductCard from "@/components/ProductCard";
+import ProjectCard from "@/components/ProjectCard";
+import Enquiry from "@/components/Enquiry";
 import { getProducts } from "@/lib/data";
-
-// Re-check Sanity periodically so new products show up without a redeploy,
-// without hitting the CMS on every single request.
+import { SERVICES, PORTFOLIO, RESEARCH } from "@/lib/content";
+import { pageMetadata } from "@/lib/seo";
+export const metadata = pageMetadata(
+  "Software, Education & Research",
+  "Practical software, digital learning platforms, web development and research-driven technology from A-Factor EdTech Solutions.",
+  "/",
+);
 export const revalidate = 60;
-
 export default async function Home() {
-  const PRODUCTS = await getProducts();
+  const products = await getProducts();
   return (
     <>
-      {/* HERO */}
-      <section
-        style={{
-          background: `radial-gradient(120% 100% at 15% 0%, ${T.navyLight} 0%, ${T.navy} 45%, ${T.navyDeep} 100%)`,
-          color: T.cream,
-          paddingTop: 160,
-          paddingBottom: 120,
-          position: "relative",
-          overflow: "hidden",
-        }}
-      >
-        <div style={{ position: "absolute", top: -60, right: -60, opacity: 0.9 }}>
-          <Seal size={280} />
-        </div>
-        <div className="max-w-6xl mx-auto px-6 relative afactor-rise">
-          <Tag>A-Factor EdTech Solutions</Tag>
-          <h1
-            style={{
-              fontFamily: "Fraunces, serif",
-              fontWeight: 500,
-              fontStyle: "italic",
-              fontSize: "clamp(2.4rem, 5vw, 4rem)",
-              lineHeight: 1.08,
-              margin: "22px 0 20px",
-              maxWidth: 720,
-            }}
-          >
-            Building the digital infrastructure of African education.
-          </h1>
-          <p style={{ fontSize: 17, lineHeight: 1.7, maxWidth: 560, color: `${T.cream}CC` }}>
-            A-Factor EdTech Solutions designs and operates software for schools, students,
-            and professionals — from school management systems already trusted by hundreds
-            of institutions, to AI writing tools and verifiable digital credentials.
-          </p>
-          <div className="flex flex-wrap" style={{ gap: 14, marginTop: 36 }}>
-            <Link
-              href="/products"
-              className="afactor-btn"
-              style={{
-                background: `linear-gradient(120deg, ${T.gold}, ${T.goldLight})`,
-                color: T.navyDeep,
-                borderRadius: 6,
-                padding: "13px 26px",
-                fontWeight: 600,
-                fontSize: 14,
-                textDecoration: "none",
-                display: "inline-block",
-              }}
-            >
-              View Our Products
-            </Link>
-            <Link
-              href="/docs"
-              className="afactor-btn"
-              style={{
-                background: "transparent",
-                color: T.cream,
-                border: `1px solid ${T.cream}55`,
-                borderRadius: 6,
-                padding: "13px 26px",
-                fontWeight: 500,
-                fontSize: 14,
-                textDecoration: "none",
-                display: "inline-block",
-              }}
-            >
-              Documentation
-            </Link>
+      <section className="hero">
+        <div className="container hero-inner">
+          <div>
+            <p className="eyebrow">EDUCATION · TECHNOLOGY · INNOVATION</p>
+            <h1>
+              Engineering
+              <br />
+              possibility.
+              <br />
+              <em>Building what’s next.</em>
+            </h1>
+            <p className="hero-description">
+              Software that solves real problems. Learning that opens doors.
+              Research that moves ideas forward.
+            </p>
+            <div className="hero-actions">
+              <Link className="button button-gold" href="/products">
+                Explore our solutions <span aria-hidden="true">↗</span>
+              </Link>
+              <Link className="button button-outline" href="/portfolio">
+                View our work <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+            <p className="hero-footnote">
+              INDEPENDENT THINKING. PRACTICAL TECHNOLOGY.
+            </p>
+          </div>
+          <div className="hero-visual" aria-hidden="true">
+            <div className="orbit third" />
+            <div className="orbit" />
+            <div className="orbit second" />
+            <div className="hero-emblem">
+              <Seal size={245} spin />
+            </div>
+            <div className="orbit-card one">
+              <span>01 / SOFTWARE</span>
+              <strong>Built for purpose.</strong>
+            </div>
+            <div className="orbit-card two">
+              <span>02 / EDUCATION</span>
+              <strong>Designed to empower.</strong>
+            </div>
+            <div className="orbit-card three">
+              <i className="status-dot" />
+              <strong>03 / RESEARCH & INNOVATION</strong>
+            </div>
           </div>
         </div>
       </section>
-
-      {/* STRIP */}
-      <section style={{ background: T.navyDeep, padding: "22px 24px" }}>
-        <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between" style={{ gap: 16 }}>
-          {["500+ Schools Served", "Multi-Product Portfolio", "Nigerian-Registered Company"].map((t) => (
-            <span
-              key={t}
-              style={{
-                fontFamily: "'IBM Plex Mono', monospace",
-                fontSize: 12,
-                letterSpacing: "0.08em",
-                color: T.goldLight,
-                opacity: 0.9,
-              }}
-            >
-              {t}
-            </span>
-          ))}
+      <div className="capability-strip">
+        <div className="container">
+          <span>ONE COMPANY. CONNECTED CAPABILITIES.</span>
+          <span>SOFTWARE ENGINEERING</span>
+          <b className="strip-divider" aria-hidden="true">
+            /
+          </b>
+          <span>EDUCATIONAL TECHNOLOGY</span>
+          <b className="strip-divider" aria-hidden="true">
+            /
+          </b>
+          <span>RESEARCH & INNOVATION</span>
         </div>
-      </section>
-
-      {/* PRODUCTS PREVIEW */}
-      <section style={{ padding: "88px 24px", background: T.cream }}>
-        <div className="max-w-6xl mx-auto">
-          <Tag>What we build</Tag>
-          <h2
-            style={{
-              fontFamily: "Fraunces, serif",
-              fontWeight: 600,
-              fontSize: "clamp(1.8rem, 3vw, 2.4rem)",
-              color: T.navy,
-              margin: "16px 0 44px",
-            }}
-          >
-            A portfolio of products, one standard of quality.
-          </h2>
-          <div className="grid md:grid-cols-3" style={{ gap: 24 }}>
-            {PRODUCTS.map((p) => (
-              <div
-                key={p.name}
-                className="afactor-card"
-                style={{
-                  background: "#fff",
-                  border: `1px solid ${T.navy}14`,
-                  borderRadius: 10,
-                  padding: 28,
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: 12,
-                }}
-              >
-                <div className="flex items-center justify-between">
-                  <h3 style={{ fontFamily: "Fraunces, serif", fontWeight: 600, fontSize: 20, color: T.navy }}>
-                    {p.name}
-                  </h3>
-                  <span
-                    style={{
-                      fontSize: 10,
-                      fontFamily: "'IBM Plex Mono', monospace",
-                      letterSpacing: "0.06em",
-                      color: p.status === "Live" ? T.blueSteel : T.gold,
-                      border: `1px solid ${p.status === "Live" ? T.blueSteel : T.gold}55`,
-                      borderRadius: 3,
-                      padding: "2px 6px",
-                    }}
-                  >
-                    {p.status.toUpperCase()}
-                  </span>
-                </div>
-                <p style={{ fontSize: 13, fontWeight: 600, color: T.blueSteel }}>{p.tagline}</p>
-                <p style={{ fontSize: 14, lineHeight: 1.6, color: `${T.ink}CC` }}>{p.detail}</p>
-              </div>
+      </div>
+      <section className="section">
+        <div className="container">
+          <SectionHeading
+            eyebrow="OUR PRODUCTS & PLATFORMS"
+            title={
+              <>
+                Ideas turned into
+                <br />
+                useful things.
+              </>
+            }
+            description="Purpose-built platforms for institutions, learners and professionals. Each one begins with a real problem worth solving."
+            href="/products"
+            linkLabel="Discover all platforms"
+          />
+          <div className="product-grid">
+            {products.slice(0, 3).map((p, i) => (
+              <ProductCard key={p.href} product={p} index={i} />
             ))}
           </div>
         </div>
       </section>
-
-      {/* MISSION BAND */}
-      <section
-        style={{
-          background: `linear-gradient(115deg, ${T.navy} 0%, ${T.blueSteel} 100%)`,
-          color: T.cream,
-          padding: "80px 24px",
-        }}
-      >
-        <div className="max-w-4xl mx-auto text-center">
-          <h2
-            style={{
-              fontFamily: "Fraunces, serif",
-              fontStyle: "italic",
-              fontWeight: 500,
-              fontSize: "clamp(1.6rem, 3vw, 2.2rem)",
-              lineHeight: 1.4,
-            }}
-          >
-            "Reliable software, built in Nigeria, for the way African schools and
-            professionals actually work."
-          </h2>
+      <section className="section section-white">
+        <div className="container">
+          <SectionHeading
+            eyebrow="HOW WE CAN HELP"
+            title="Your ambition. Our capabilities."
+            description="From the first conversation to a working solution, we connect technical thinking with the needs of your organisation."
+            href="/services"
+            linkLabel="Explore our services"
+          />
+          <div className="capabilities-grid">
+            {SERVICES.map((s) => (
+              <article className="service-card" key={s.slug}>
+                <p className="eyebrow">{s.category}</p>
+                <h3>{s.name}</h3>
+                <p>{s.summary}</p>
+                <Link href={"/services/" + s.slug} className="text-link">
+                  Explore capability <span aria-hidden="true">↗</span>
+                </Link>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
+      <section className="section">
+        <div className="container">
+          <SectionHeading
+            eyebrow="SELECTED WORK"
+            title={
+              <>
+                A little less talk.
+                <br />A little more built.
+              </>
+            }
+            description="Web experiences and research software, with the context behind each project."
+            href="/portfolio"
+            linkLabel="View portfolio"
+          />
+          <div className="project-grid">
+            {[PORTFOLIO[2], PORTFOLIO[3]].map((p) => (
+              <ProjectCard key={p.slug} project={p} />
+            ))}
+          </div>
+          <p className="catalogue-note">
+            Project graphics are illustrations. FECAE is an independent concept;
+            CertiVerf is a research prototype.
+          </p>
+        </div>
+      </section>
+      <section className="section research-band">
+        <div className="container">
+          <div className="research-layout">
+            <div>
+              <SectionHeading
+                eyebrow="RESEARCH & INNOVATION"
+                title={
+                  <>
+                    Curiosity is part
+                    <br />
+                    of the process.
+                  </>
+                }
+                description="Our work connects software engineering with physics, scientific computing and the exploration of emerging technologies."
+              />
+              <Link className="text-link" href="/research">
+                Explore our research <span aria-hidden="true">↗</span>
+              </Link>
+              <div className="research-graphic" aria-hidden="true">
+                <div />
+                <span />
+                <small>ASK. MODEL. EXPLORE.</small>
+              </div>
+            </div>
+            <div className="research-list">
+              {RESEARCH.map((r) => (
+                <Link
+                  className="research-row"
+                  key={r.slug}
+                  href={"/research/" + r.slug}
+                >
+                  <div>
+                    <h3>{r.name}</h3>
+                    <p>{r.status}</p>
+                  </div>
+                  <span aria-hidden="true">↗</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="section section-white">
+        <div className="container about-layout">
+          <SectionHeading
+            eyebrow="THE COMPANY BEHIND THE WORK"
+            title={
+              <>
+                Rooted in education.
+                <br />
+                Driven by possibility.
+              </>
+            }
+          />
+          <div className="about-copy">
+            <p>
+              A-Factor EdTech Solutions brings together software development,
+              educational technology and research to build practical tools for
+              people and organisations.
+            </p>
+            <p>
+              Founded by Fatai Olalekan Dawodu, a software engineer, physicist
+              and educator, our approach starts with understanding the problem —
+              then building something useful.
+            </p>
+            <Link className="text-link" href="/about">
+              Get to know A-Factor <span aria-hidden="true">↗</span>
+            </Link>
+            <div className="about-note">
+              EDUCATION AT OUR CORE. ENGINEERING IN OUR APPROACH.
+            </div>
+          </div>
+        </div>
+      </section>
+      <Enquiry />
     </>
   );
 }

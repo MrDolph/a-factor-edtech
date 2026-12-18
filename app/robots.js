@@ -1,9 +1,10 @@
+import { COMPANY } from "@/lib/content";
+import { isProduction } from "@/lib/seo";
 export default function robots() {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: "https://afactoredtech.com.ng/sitemap.xml",
+    rules: isProduction
+      ? { userAgent: "*", allow: "/" }
+      : { userAgent: "*", disallow: "/" },
+    ...(isProduction ? { sitemap: COMPANY.url + "/sitemap.xml" } : {}),
   };
 }

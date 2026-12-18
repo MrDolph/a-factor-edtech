@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-18",
+  "status": "pre-merge validation passed; preview and release pending",
+  "approval": "Owner explicitly authorised merge of upgrade into main and production release after making WhatsApp less intrusive.",
+  "change": "Replace wide floating WhatsApp pill with 48px circular icon; retain accessible name/hover label and full Contact-page button; phone remains absent from visible page text.",
+  "browser": {
+    "date": "2026-12-18T13:59:44.288Z",
+    "results": [
+      {
+        "width": 1440,
+        "route": "/",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 1440,
+        "route": "/contact",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 768,
+        "route": "/",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 768,
+        "route": "/contact",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 390,
+        "route": "/",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 390,
+        "route": "/contact",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 320,
+        "route": "/",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      },
+      {
+        "width": 320,
+        "route": "/contact",
+        "iconSize": "48x48",
+        "labelScreenReaderOnly": true,
+        "keyboardFocusable": true,
+        "controlsSeparated": true,
+        "overflow": false,
+        "axeViolations": 0
+      }
+    ],
+    "pageErrors": [],
+    "messagesSent": 0
+  },
+  "regressionTests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "dependencyAdvisories": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "lint": "pnpm lint exited 0",
+  "productionBuild": {
+    "exitCode": 0,
+    "environment": "VERCEL_ENV=production in process only",
+    "generatedPages": 37
+  },
+  "productionHttp": {
+    "contentRoutes": 29,
+    "notFoundRoutes": 5,
+    "indexingRulesVerified": true,
+    "products": 6
+  },
+  "merge": "not performed",
+  "deployment": "not performed",
+  "limitations": [
+    "Automated Chrome/axe checks are not comprehensive accessibility certification.",
+    "Compact fixed icon takes less space; no claim that underlying content can never pass beneath it.",
+    "First browser harness attempt failed due missing explicit context; corrected rerun passed."
+  ],
+  "rollbackReference": {
+    "date": "2026-12-18T14:02:30.407Z",
+    "url": "https://www.a-factoredtechsolutions.com.ng/",
+    "status": 200,
+    "bodySha256": "da8b02f4216d64524c3d645a040b2c6f9c6002259b046eccf0b736b83f4344ad",
+    "productionCommit": "ebf4c226772f2009e01e001d39bbf32df56f3caa",
+    "productionDeployment": "dpl_ALgVxdwS2snNtnqztTkjENWcZJJB"
+  },
+  "evidenceHashes": {
+    "qa-results/compact-whatsapp-2026-12-18.json": "eded97ac4f7dc42f26b66156b3b9e61505ef22917d3b1c6b2fc737662c31be58",
+    "qa-results/production-build.log": "f158041cc887ccc31754d253df877a08a083ff7c355e33b40eb2d6ffa1e0b156",
+    "qa-results/http-production-local.json": "81b37d75e45f28d1bb7d2650fd7d1b7df80b9df26a1b15dc7f3cc27c7bf1b85e",
+    "qa-results/release-unit.log": "716491b46d3f7edb4bb9fc074f3b42fde6b8ccc19863cf762acc2851c3da5d83",
+    "qa-results/release-lint.log": "77b3b17e0f0d5d2b0e95c3ea0221b34e56b6f736de1d2cb114a0ba57b054d79d",
+    "qa-results/release-audit.json": "8e94073dc191fc87ce1a7ae40b2ac4e0258aa3308d67724d6a4fcc1b937fbc87"
+  }
+}

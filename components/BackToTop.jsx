@@ -17,12 +17,20 @@ export default function BackToTop() {
 
   return (
     <button
-      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      onClick={() =>
+        window.scrollTo({
+          top: 0,
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
+            .matches
+            ? "auto"
+            : "smooth",
+        })
+      }
       aria-label="Back to top"
       className="afactor-btn"
       style={{
         position: "fixed",
-        bottom: 24,
+        bottom: "calc(88px + env(safe-area-inset-bottom, 0px))",
         right: 24,
         width: 46,
         height: 46,

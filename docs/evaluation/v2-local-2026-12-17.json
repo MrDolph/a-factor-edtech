@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-17",
+  "project": "A-Factor EdTech Solutions V2",
+  "branch": "upgrade",
+  "productionBase": "ebf4c226772f2009e01e001d39bbf32df56f3caa",
+  "status": "local validation passed; staging deployment pending",
+  "runtime": {
+    "node": "24.12.0",
+    "next": "15.5.31",
+    "react": "18.3.1",
+    "pnpm": "11.14.0",
+    "postcssOverride": "8.5.35"
+  },
+  "checks": {
+    "unitTests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "lint": "passed",
+    "cleanInstall": "fresh temporary directory, frozen lockfile, dependency lifecycle scripts disabled; exit 0",
+    "dependencyAudit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "http": {
+      "contentRoutes": 29,
+      "notFoundRoutes": 5,
+      "products": 6,
+      "previewRobots": true,
+      "confirmedEmail": true,
+      "contactMailtoOnly": true
+    },
+    "browser": {
+      "results": 21,
+      "errors": [],
+      "viewportWidths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "horizontalOverflows": 0,
+      "axeAuditedViews": 17,
+      "axeViolations": 0,
+      "interactionChecks": [
+        {
+          "test": "mobile menu expand, escape and route close",
+          "passed": true
+        },
+        {
+          "test": "reduced motion",
+          "passed": true
+        },
+        {
+          "test": "skip link first keyboard stop",
+          "passed": true
+        },
+        {
+          "test": "skip link moves focus to main",
+          "passed": true
+        }
+      ],
+      "scope": "Chrome, automated WCAG 2/2.1 A/AA checks; not a comprehensive accessibility certification"
+    },
+    "productionBuild": {
+      "exitCode": 0,
+      "generatedPages": 37,
+      "contentRoutes": 29,
+      "firstLoadSharedJs": "102 kB (build report, not a performance audit)"
+    }
+  },
+  "externalLinks": [
+    {
+      "url": "https://afacsims.com.ng",
+      "status": 200,
+      "finalUrl": "https://afacsims.com.ng/",
+      "title": "AFACSIMS — IMS",
+      "challenge": false
+    },
+    {
+      "url": "https://afactor.vercel.app",
+      "status": 200,
+      "finalUrl": "https://afactor.vercel.app/",
+      "title": "A-Factor STEM Studio — Physics simulations for every curriculum",
+      "challenge": false
+    },
+    {
+      "url": "https://AfacPara-frontend.vercel.app",
+      "status": 200,
+      "finalUrl": "https://afacpara-frontend.vercel.app/",
+      "title": "AfacPara — AI Writing Assistant for Africa",
+      "challenge": false
+    },
+    {
+      "url": "https://afac-evh.vercel.app",
+      "error": "TimeoutError"
+    },
+    {
+      "url": "https://mrdolph.github.io/certiVerf/v22/",
+      "status": 200,
+      "finalUrl": "https://mrdolph.github.io/certiVerf/v22/",
+      "title": "CertiVerf — Blockchain Certificate Verification System",
+      "challenge": false
+    },
+    {
+      "url": "https://afactor-academy.vercel.app",
+      "status": 200,
+      "finalUrl": "https://afactor-academy.vercel.app/",
+      "title": "A-Factor Academy",
+      "challenge": false
+    },
+    {
+      "url": "https://enviro-test-construct-fatai-1.42web.io/",
+      "status": 200,
+      "finalUrl": "https://enviro-test-construct-fatai-1.42web.io/",
+      "title": null,
+      "challenge": true
+    },
+    {
+      "url": "https://enviro-health-fatai.42web.io/",
+      "status": 200,
+      "finalUrl": "https://enviro-health-fatai.42web.io/",
+      "title": null,
+      "challenge": true
+    },
+    {
+      "url": "https://mrdolph.github.io/fecae-redesign-preview/",
+      "status": 200,
+      "finalUrl": "https://mrdolph.github.io/fecae-redesign-preview/",
+      "title": "FECAE independent concept",
+      "challenge": false
+    },
+    {
+      "url": "https://fecae.42web.io/",
+      "status": 200,
+      "finalUrl": "https://fecae.42web.io/",
+      "title": null,
+      "challenge": true
+    },
+    {
+      "url": "https://mrdof-portfolio.vercel.app/",
+      "status": 200,
+      "finalUrl": "https://mrdof-portfolio.vercel.app/",
+      "title": "Fatai Dawodu | Portfolio",
+      "challenge": false
+    }
+  ],
+  "limitations": [
+    "Live Sanity dataset not connected or audited; synthetic fallback validation only.",
+    "External WordPress demos returned browser challenges; Exam Voucher Hub timed out.",
+    "Product feature completeness, usage statistics and research outcomes not independently verified.",
+    "Owner design acceptance, preview access and production approval pending.",
+    "ESLint 9 registry deprecation retained for Next 15 compatibility; no claim of long-term support."
+  ],
+  "localEvidence": {
+    "qa-results/browser.json": {
+      "sha256": "a69ed42828c3d5622f2c50ea2b9a530444c886d46c4428ef947619bdfc200f13"
+    },
+    "qa-results/http.json": {
+      "sha256": "176d36ff44ba7dae8ba4ff99dd8b06a509a00e0cb0229e76336df4b8074a933e"
+    },
+    "qa-results/dependency-audit.json": {
+      "sha256": "8e94073dc191fc87ce1a7ae40b2ac4e0258aa3308d67724d6a4fcc1b937fbc87"
+    },
+    "qa-results/clean-install.log": {
+      "sha256": "5d62b4ab136bfab3fe78d430d45bd8e9132e45cdec32c5899d547f905000ba3a"
+    },
+    "qa-results/unit.log": {
+      "sha256": "7bf192bcc795dd6d90860a1c9a8f8ec9e91bd0e0fcc42cbf8cf4e578dfa3ad95"
+    },
+    "qa-results/lint.log": {
+      "sha256": "77b3b17e0f0d5d2b0e95c3ea0221b34e56b6f736de1d2cb114a0ba57b054d79d"
+    },
+    "qa-results/build.log": {
+      "sha256": "a8a2083d0712adafdd445b77189d4980c5f021b578022f0290827b3a7d218bfb"
+    }
+  }
+}

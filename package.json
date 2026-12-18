@@ -6,17 +6,24 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint app components lib tests scripts next.config.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "qa:http": "node scripts/http-qa.cjs",
+    "qa:browser": "node scripts/browser-qa.cjs"
   },
   "dependencies": {
     "@sanity/client": "^6.24.1",
-    "next": "14.2.35",
+    "next": "15.5.31",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
     "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.38",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "15.5.31",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.4"
-  }
+  },
+  "packageManager": "pnpm@11.14.0"
 }

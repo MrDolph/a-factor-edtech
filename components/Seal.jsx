@@ -1,19 +1,16 @@
 "use client";
 
-import { useRef } from "react";
+import { useId } from "react";
 
 /* Shield emblem — the signature element. A certification shield
    wrapped in a laurel wreath (academic achievement), with circuit
    traces rising out of an open book (tech grown from education) —
    directly tied to the "government recognition" brief. */
-let shieldUidCounter = 0;
 
 export default function Seal({ size = 120, spin = true }) {
-  const uidRef = useRef(null);
-  if (uidRef.current === null) {
-    uidRef.current = "s" + shieldUidCounter++;
-  }
-  const markup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  const uid = useId().replace(/:/g, "");
+  const markup =
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
   <defs>
     <linearGradient id="goldGrad__UID__" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F0D496"/>
@@ -89,7 +86,9 @@ export default function Seal({ size = 120, spin = true }) {
   <path d="M62,150 C78,143 90,143 100,150" fill="none" stroke="#0B1E3D" stroke-width="0.6" opacity="0.3"/>
   <path d="M100,150 C110,143 122,143 138,150" fill="none" stroke="#0B1E3D" stroke-width="0.6" opacity="0.3"/>
 </svg>
-`.split("__UID__").join(uidRef.current);
+`
+      .split("__UID__")
+      .join(uid);
   return (
     <div
       style={{
